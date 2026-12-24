@@ -1,0 +1,42 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url(fonts/PlusJakartaSans.ttf) format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --latar: #f6f8f7; --teks: #10201a; --redup: #475569;
+  --kartu: #ffffff; --garis: #e2e8f0; --aksen: #0b6b4f; --lunak: #e6f2ed;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --latar: #0f1513; --teks: #ecf3f0; --redup: #a7b8b1;
+    --kartu: #1a2320; --garis: #2a3733; --aksen: #8fe0be; --lunak: #1f3a30;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--latar); color: var(--teks); font: 500 17px/1.65 "Plus Jakarta Sans", system-ui, sans-serif; }
+.wadah { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--aksen); }
+h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.12; font-weight: 800; letter-spacing: -.02em; margin: 0 0 16px; text-wrap: balance; }
+h2 { font-size: 24px; line-height: 1.3; font-weight: 800; margin: 40px 0 12px; }
+h3 { font-size: 17px; margin: 0 0 4px; }
+p, li { max-width: 65ch; }
+p { margin: 0 0 14px; }
+.redup, .bawah { color: var(--redup); }
+.atas { padding-top: 20px; padding-bottom: 20px; }
+.merek { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 800; color: var(--teks); text-decoration: none; }
+.hero { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: center; padding: 32px 0; }
+.pembuka { font-size: 19px; color: var(--redup); }
+.lencana { display: inline-block; padding: 4px 12px; border-radius: 8px; background: var(--lunak); color: var(--aksen); font-size: 14px; font-weight: 700; }
+.layar { display: block; width: 100%; height: auto; border: 1px solid var(--garis); border-radius: 28px; }
+.fitur { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.fitur li { background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; padding: 18px; }
+.fitur p { margin: 0; color: var(--redup); font-size: 15px; }
+.bawah { margin-top: 64px; padding-top: 24px; padding-bottom: 32px; border-top: 1px solid var(--garis); font-size: 15px; }
+.bawah nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 12px; }
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; gap: 24px; }
+  .hero picture { max-width: 280px; margin: 0 auto; }
+}

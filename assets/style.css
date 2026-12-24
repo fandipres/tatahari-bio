@@ -1,9 +1,9 @@
-/* Planin bio. Tata letak dan warna beranda memakai Tailwind (dimuat di tiap halaman).
+/* Tatahari bio. Tata letak dan warna beranda memakai Tailwind (dimuat di tiap halaman).
    Berkas ini hanya memuat font lokal, gaya halaman teks (.prose), dan animasi muncul.
-   Palet disamakan dengan aplikasi (planin_mobile). */
+   Palet disamakan dengan aplikasi (tatahari_mobile). */
 @font-face {
   font-family: "Plus Jakarta Sans";
-  src: url("fonts/PlusJakartaSans.ttf") format("truetype");
+  src: url("fonts/PlusJakartaSans.woff2") format("woff2");
   font-weight: 200 800;
   font-display: swap;
 }
